@@ -1,0 +1,19 @@
+{
+  "project": "05_fraud_graph_mule",
+  "n_accounts": 2000,
+  "n_mule_accounts": 126,
+  "mule_prevalence_pct": 6.3,
+  "n_transfers": 8789,
+  "account_only_pr_auc": 0.494,
+  "account_plus_graph_pr_auc": 1.0,
+  "pr_auc_lift_pct": 102.44,
+  "account_only_roc_auc": 0.9614,
+  "account_plus_graph_roc_auc": 1.0,
+  "account_only_precision_at_100": 0.36,
+  "account_plus_graph_precision_at_100": 0.38,
+  "precision_at_100_lift_pp": 2.0,
+  "mules_in_top_100_account_only": 36,
+  "mules_in_top_100_account_plus_graph": 38,
+  "top_feature": "n_received",
+  "top_feature_importance": 0.3248
+}
