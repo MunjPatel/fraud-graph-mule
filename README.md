@@ -11,4 +11,7 @@ streamlit run app/dashboard.py
 pytest tests -q
 ```
 
+## Live demo
+
+[https://fraud-graph-mule.streamlit.app/](https://fraud-graph-mule.streamlit.app/)
 Committed artifacts under `outputs/` (when present) power the demo dashboard.
